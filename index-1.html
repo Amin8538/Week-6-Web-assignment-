@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header>
+        <button id="toggle-mode">Toggle Dark Mode</button>
+    </header>
+    <main>
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <button class="faq-toggle">What is this website about?</button>
+            <div class="faq-content">
+                <p>This website is about interactive web development.</p>
+            </div>
+            <button class="faq-toggle">How do I use this website?</button>
+            <div class="faq-content">
+                <p>You can use this website by clicking on the interactive elements.</p>
+            </div>
+        </section>
+        <section id="counter">
+            <h2>Counter</h2>
+            <button id="decrement">-</button>
+            <span id="count">0</span>
+            <button id="increment">+</button>
+        </section>
+        <section id="form">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <span id="name-error"></span>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <span id="email-error"></span>
+                <br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password">
+                <span id="password-error"></span>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
